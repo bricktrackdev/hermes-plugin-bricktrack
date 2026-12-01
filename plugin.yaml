@@ -1,0 +1,28 @@
+name: bricktrack
+version: 1.0.0
+description: "LEGO set prices for Hermes through the BrickTrack API: find a set number in the catalog of official sets, read its price history on four LEGO stores, and keep a watchlist that checks prices on a schedule and emails on drops and restocks."
+author: BrickTrack
+license: MIT
+requires_hermes: ">=0.21.6"
+provides_tools:
+  - bricktrack_search_sets
+  - bricktrack_price_history
+  - bricktrack_track_product
+  - bricktrack_list_tracked
+  - bricktrack_tracked_product
+  - bricktrack_update_tracking
+  - bricktrack_check_now
+  - bricktrack_stop_tracking
+  - bricktrack_account
+provides_hooks: []
+provides_middleware: []
+requires_env:
+  - name: BRICKTRACK_API_KEY
+    description: BrickTrack API key
+    url: https://www.bricktrack.dev/app
+    secret: true
+config_schema:
+  api_key:
+    type: secret
+    env: BRICKTRACK_API_KEY
+    label: BrickTrack API key
