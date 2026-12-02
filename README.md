@@ -90,7 +90,7 @@ When the set has no history yet, `bricktrack_track_product` starts one.
 
 ## What it does on your machine
 
-- **Network:** calls `https://www.bricktrack.dev/api/v1` only, with your `BRICKTRACK_API_KEY`. Some calls use credits on your BrickTrack account.
+- **Network:** calls `https://www.bricktrack.dev/api/v1` only, with your `BRICKTRACK_API_KEY`, and refuses a redirect to any other address, so the key never leaves that host. Some calls use credits on your BrickTrack account.
 - **Credentials:** reads the key only through Hermes's secret scope. It stores nothing.
 - **Nothing else:** no files written, no processes started, no telemetry, no self-update. Standard library only, no dependencies.
 
